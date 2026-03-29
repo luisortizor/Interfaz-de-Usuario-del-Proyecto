@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Curiosidades y Algo Mas</title>
+    <link rel="icon" href="assets/images/logo-transparent.ico">
+    <link rel="stylesheet" href="assets/fontawesome/css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Checkbox para controlar el menú móvil -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <!-- Overlay para cerrar menú -->
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <header class="main-header">
+        <div class="header-content">
+            <!-- Logo - Imagen -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo-transparent.png" alt="Logo" class="logo-image">
+            </a>
+
+            <!-- Barra de Búsqueda -->
+            <div class="search-bar">
+                <form class="search-form">
+                    <input type="text" class="search-input" placeholder="Buscar productos">
+                    <button type="submit" class="search-button">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Botón Hamburguesa para Móvil -->
+            <label for="menu-toggle" class="hamburger-btn" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <!-- Iconos de usuario (Desktop) -->
+            <div class="header-icons">
+                <div class="header-icon">
+                    <a href="login.html" class="icon-btn">
+                        <i class="fa-solid fa-user"></i>
+                        <span class="icon-label">Mi Cuenta</span>
+                    </a>
+                </div>
+                <div class="header-icon">
+                    <a href="#" class="icon-btn">
+                        <i class="fa-solid fa-heart"></i>
+                        <span class="icon-label">Favoritos</span>
+                    </a>
+                </div>
+                <div class="header-icon">
+                    <a href="#" class="icon-btn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="icon-label">Mi Carrito</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav class="menu">
+        <!-- Botón Cerrar para Móvil -->
+        <label for="menu-toggle" class="close-menu-btn" aria-label="Cerrar menú">
+            <i class="fa-solid fa-times"></i>
+        </label>
+
+        <div class="nav-content">
+            <ul class="nav-menu">
+                <!-- Papelería -->
+                <li class="nav-item">
+                    <a href="papeleria.html" class="nav-link">Papelería</a>
+                    <ul class="submenu">
+                        <li><a href="#" class="submenu-link">Cuadernos</a></li>
+                        <li><a href="#" class="submenu-link">Block</a></li>
+                        <li><a href="#" class="submenu-link">Cartulinas</a></li>
+                        <li><a href="#" class="submenu-link">Cartucheras</a></li>
+                        <li><a href="#" class="submenu-link">Carpetas</a></li>
+                        <li><a href="#" class="submenu-link">Libros</a></li>
+                        <li><a href="#" class="submenu-link">Pegantes</a></li>
+                        <li><a href="#" class="submenu-link">Tijeras</a></li>
+                    </ul>
+                </li>
+
+                <!-- Oficina -->
+                <li class="nav-item">
+                    <a href="oficina.html" class="nav-link">Oficina</a>
+                    <ul class="submenu">
+                        <li><a href="#" class="submenu-link">Acetato</a></li>
+                        <li><a href="#" class="submenu-link">Agendas</a></li>
+                        <li><a href="#" class="submenu-link">Cosedoras</a></li>
+                        <li><a href="#" class="submenu-link">Perforadoras</a></li>
+                        <li><a href="#" class="submenu-link">Resma</a></li>
+                        <li><a href="#" class="submenu-link">Sobres</a></li>
+                        <li><a href="#" class="submenu-link">Tableros</a></li>
+                    </ul>
+                </li>
+
+                <!-- Escritura -->
+                <li class="nav-item">
+                    <a href="escritura.html" class="nav-link">Escritura</a>
+                    <ul class="submenu">
+                        <li><a href="#" class="submenu-link">Bolígrafos</a></li>
+                        <li><a href="#" class="submenu-link">Borradores</a></li>
+                        <li><a href="#" class="submenu-link">Colores</a></li>
+                        <li><a href="#" class="submenu-link">Correctores</a></li>
+                        <li><a href="#" class="submenu-link">Crayones</a></li>
+                        <li><a href="#" class="submenu-link">Lápices</a></li>
+                        <li><a href="#" class="submenu-link">Marcadores</a></li>
+                        <li><a href="#" class="submenu-link">Resaltadores</a></li>
+                    </ul>
+                </li>
+
+                <!-- Artístico -->
+                <li class="nav-item">
+                    <a href="artistico.html" class="nav-link">Artístico</a>
+                    <ul class="submenu">
+                        <li><a href="#" class="submenu-link">Lienzos</a></li>
+                        <li><a href="#" class="submenu-link">Acrílicos</a></li>
+                        <li><a href="#" class="submenu-link">Temperas</a></li>
+                        <li><a href="#" class="submenu-link">Plastilinas</a></li>
+                        <li><a href="#" class="submenu-link">Fiestas</a></li>
+                    </ul>
+                </li>
+
+                <!-- Tecnología -->
+                <li class="nav-item">
+                    <a href="tecnologia" class="nav-link">Tecnología</a>
+                    <ul class="submenu">
+                        <li><a href="#" class="submenu-link">Memorias USB</a></li>
+                        <li><a href="#" class="submenu-link">Teclados</a></li>
+                        <li><a href="#" class="submenu-link">Mouse</a></li>
+                        <li><a href="#" class="submenu-link">Cables USB</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main>
+
+        <form class="form">
+            <h2 class="form__title">Registro de Usuario</h2>
+            <p class="form__paragraph">
+                ¿Ya tienes una cuenta?
+                <a href="login.html" class="form__link">Inicia sesión aquí</a>
+            </p>
+
+            <div class="form__container">
+                <!-- Nombres -->
+                <div class="form__group">
+                    <input type="text" id="nombres" class="form__input" placeholder=" " required>
+                    <label for="nombres" class="form__label">Nombres:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Apellidos -->
+                <div class="form__group">
+                    <input type="text" id="apellidos" class="form__input" placeholder=" " required>
+                    <label for="apellidos" class="form__label">Apellidos:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Celular -->
+                <div class="form__group">
+                    <input type="tel" id="celular" class="form__input" placeholder=" " required>
+                    <label for="celular" class="form__label">Celular:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Correo -->
+                <div class="form__group">
+                    <input type="email" id="correo" class="form__input" placeholder=" " required>
+                    <label for="correo" class="form__label">Correo electrónico:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Fecha de nacimiento -->
+                <div class="form__group">
+                    <input type="date" id="fechaNacimiento" class="form__input" placeholder=" " required>
+                    <label for="fechaNacimiento" class="form__label">Fecha de nacimiento:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Contraseña -->
+                <div class="form__group">
+                    <input type="password" id="password" class="form__input" placeholder=" " required>
+                    <label for="password" class="form__label">Contraseña:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Confirmar contraseña -->
+                <div class="form__group">
+                    <input type="password" id="confirmPassword" class="form__input" placeholder=" " required>
+                    <label for="confirmPassword" class="form__label">Confirmar contraseña:</label>
+                    <span class="form__line"></span>
+                </div>
+
+                <!-- Términos y condiciones -->
+                <div class="form__group form__group--checkbox">
+                    <input type="checkbox" id="terminos" class="form__checkbox" required>
+                    <label for="terminos" class="form__label--checkbox">
+                        Acepto los
+                        <a href="#" class="form__link">términos y condiciones</a>
+                        y la
+                        <a href="#" class="form__link">política de privacidad</a>
+                    </label>
+                </div>
+
+                <!-- Botón de registro -->
+                <input type="submit" class="form__submit" value="Registrarme">
+            </div>
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Mis Curiosidades y Algo Más</h3>
+                <p class="footer-description">Tu tienda de confianza para todo en papelería, material de oficina y
+                    manualidades. Calidad y servicio desde 2010.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Categorías</h3>
+                <ul>
+                    <li><a href="papeleria.html">Papelería</a></li>
+                    <li><a href="oficina.html">Oficina</a></li>
+                    <li><a href="escritura.html">Escritura</a></li>
+                    <li><a href="artistico.html">Artístico</a></li>
+                    <li><a href="tecnologia.html">Tecnología</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-phone"></i> +57 300 123 4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> contacto@miscuriosidades.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Calle 123 #45-67, Bogotá</p>
+                    <p><i class="fa-solid fa-clock"></i> Lun-Vie: 8:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Mis Curiosidades y Algo Más. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
